@@ -1,0 +1,7 @@
+{
+  "name": "react-cloudflare",
+  "compatibility_date": "2025-12-29",
+  "assets": {
+    "directory": "./dist"
+  }
+}
